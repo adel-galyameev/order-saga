@@ -44,4 +44,4 @@ order:
       reserve-courier-event-topic: ${RESERVE_COURIER_EVENT_TOPIC:reserve-courier-event}
       reserve-courier-command-topic: ${RESERVE_COURIER_COMMAND_TOPIC:reserve-courier-command}
 
-
+test:
